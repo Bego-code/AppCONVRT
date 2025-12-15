@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="app.VentanaPrincipal">
+  <grid id="27dc6" binding="pantallaPrincipal" layout-manager="BorderLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="767" height="598"/>
+    </constraints>
+    <properties>
+      <background color="-855310"/>
+      <verifyInputWhenFocusTarget value="true"/>
+    </properties>
+    <border type="empty">
+      <size top="10" left="10" bottom="10" right="10"/>
+    </border>
+    <children>
+      <grid id="1fc3d" binding="panelMenu" layout-manager="GridLayoutManager" row-count="3" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="30" left="0" bottom="30" right="0"/>
+        <constraints border-constraint="West"/>
+        <properties>
+          <alignmentX value="0.0"/>
+          <alignmentY value="0.0"/>
+          <background color="-14211289"/>
+          <doubleBuffered value="false"/>
+          <enabled value="true"/>
+          <focusCycleRoot value="false"/>
+          <focusTraversalPolicyProvider value="false"/>
+          <focusable value="true"/>
+          <maximumSize width="102" height="173"/>
+          <minimumSize width="150" height="50"/>
+          <opaque value="true"/>
+        </properties>
+        <border type="empty">
+          <font/>
+          <size top="10" left="10" bottom="10" right="10"/>
+        </border>
+        <children>
+          <component id="b1b93" class="javax.swing.JButton" binding="buttonInmuebles" custom-create="true">
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="4" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="50" height="50"/>
+              </grid>
+            </constraints>
+            <properties>
+              <borderPainted value="false"/>
+              <contentAreaFilled value="false"/>
+              <defaultCapable value="true"/>
+              <focusPainted value="false"/>
+              <horizontalAlignment value="0"/>
+              <horizontalTextPosition value="0"/>
+              <margin top="5" left="0" bottom="0" right="0"/>
+              <opaque value="false"/>
+              <text value="Listado inmuebles"/>
+              <verticalAlignment value="0"/>
+            </properties>
+          </component>
+          <component id="8913d" class="javax.swing.JButton" binding="buttonAlquileres" custom-create="true">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="4" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="50" height="50"/>
+              </grid>
+            </constraints>
+            <properties>
+              <borderPainted value="false"/>
+              <contentAreaFilled value="false"/>
+              <defaultCapable value="true"/>
+              <focusPainted value="false"/>
+              <focusable value="false"/>
+              <text value="Busqueda alquileres"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="1a017" binding="panelContenido" layout-manager="CardLayout" hgap="0" vgap="0">
+        <constraints border-constraint="Center"/>
+        <properties>
+          <background color="-855310"/>
+          <focusTraversalPolicyProvider value="true"/>
+          <foreground color="-986896"/>
+          <opaque value="false"/>
+        </properties>
+        <clientProperties>
+          <html.disable class="java.lang.Boolean" value="false"/>
+        </clientProperties>
+        <border type="none">
+          <title-color color="-2630951"/>
+          <size top="10" left="10" bottom="10" right="10"/>
+        </border>
+        <children>
+          <grid id="25f24" binding="visionAlquileres" layout-manager="BorderLayout" hgap="0" vgap="0">
+            <constraints>
+              <card name="Card1"/>
+            </constraints>
+            <properties>
+              <background color="-855310"/>
+              <foreground color="-855310"/>
+            </properties>
+            <border type="empty">
+              <size top="30" left="30" bottom="30" right="30"/>
+            </border>
+            <children>
+              <grid id="fc62d" binding="panelFiltros" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+                <constraints border-constraint="North"/>
+                <properties>
+                  <background color="-14211289"/>
+                  <focusCycleRoot value="true"/>
+                  <font name="Century Gothic" size="16" style="1"/>
+                  <foreground color="-986896"/>
+                  <inheritsPopupMenu value="true"/>
+                  <maximumSize width="334" height="64"/>
+                  <opaque value="true"/>
+                </properties>
+                <border type="empty" title-justification="2">
+                  <font/>
+                  <title-color color="-2630951"/>
+                  <size top="20" left="20" bottom="20" right="20"/>
+                </border>
+                <children>
+                  <component id="c02a3" class="javax.swing.JLabel">
+                    <constraints/>
+                    <properties>
+                      <alignmentX value="0.5"/>
+                      <background color="-1620164"/>
+                      <enabled value="true"/>
+                      <font name="Century Gothic" size="17" style="1"/>
+                      <foreground color="-986896"/>
+                      <horizontalAlignment value="10"/>
+                      <iconTextGap value="3"/>
+                      <requestFocusEnabled value="true"/>
+                      <text value="Buscar desde:"/>
+                      <verticalAlignment value="0"/>
+                      <verticalTextPosition value="0"/>
+                    </properties>
+                    <clientProperties>
+                      <html.disable class="java.lang.Boolean" value="false"/>
+                    </clientProperties>
+                  </component>
+                  <grid id="60308" binding="contenedorInicio" layout-manager="BorderLayout" hgap="0" vgap="0">
+                    <constraints/>
+                    <properties>
+                      <font name="Bahnschrift" size="16" style="1"/>
+                      <opaque value="false"/>
+                    </properties>
+                    <border type="none"/>
+                    <children/>
+                  </grid>
+                  <component id="e67bc" class="javax.swing.JLabel">
+                    <constraints/>
+                    <properties>
+                      <enabled value="true"/>
+                      <focusTraversalPolicyProvider value="true"/>
+                      <focusable value="false"/>
+                      <font name="Century Gothic" size="17" style="1"/>
+                      <foreground color="-986896"/>
+                      <text value="hasta:"/>
+                    </properties>
+                  </component>
+                  <grid id="5ae1d" binding="contenedorFin" layout-manager="BorderLayout" hgap="0" vgap="0">
+                    <constraints/>
+                    <properties>
+                      <opaque value="false"/>
+                    </properties>
+                    <border type="none"/>
+                    <children/>
+                  </grid>
+                  <component id="1b413" class="javax.swing.JButton" binding="buttonBuscar">
+                    <constraints/>
+                    <properties>
+                      <background color="-986896"/>
+                      <font name="Century Gothic" size="17" style="1"/>
+                      <foreground color="-15790321"/>
+                      <horizontalTextPosition value="0"/>
+                      <opaque value="false"/>
+                      <text value="Buscar"/>
+                      <verifyInputWhenFocusTarget value="false"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <scrollpane id="698ea">
+                <constraints border-constraint="Center"/>
+                <properties>
+                  <autoscrolls value="false"/>
+                  <background color="-855310"/>
+                  <enabled value="false"/>
+                  <focusTraversalPolicyProvider value="true"/>
+                  <font name="Century Gothic" size="16" style="1"/>
+                  <foreground color="-15790321"/>
+                  <opaque value="true"/>
+                </properties>
+                <border type="empty" title-justification="2">
+                  <font/>
+                  <size top="20" left="20" bottom="20" right="20"/>
+                </border>
+                <children>
+                  <component id="a8a44" class="javax.swing.JTable" binding="tablaAlquileres">
+                    <constraints/>
+                    <properties>
+                      <autoResizeMode value="0"/>
+                      <background color="-855310"/>
+                      <fillsViewportHeight value="true"/>
+                      <font name="Century Gothic" size="12" style="1"/>
+                      <foreground color="-15790321"/>
+                      <gridColor color="-15790321"/>
+                      <opaque value="true"/>
+                      <requestFocusEnabled value="true"/>
+                      <rowHeight value="25"/>
+                      <rowSelectionAllowed value="true"/>
+                      <selectionBackground color="-11089728"/>
+                      <selectionForeground color="-14211289"/>
+                      <showHorizontalLines value="false"/>
+                      <showVerticalLines value="false"/>
+                      <surrendersFocusOnKeystroke value="true"/>
+                      <updateSelectionOnSort value="false"/>
+                    </properties>
+                    <clientProperties>
+                      <JTable.autoStartsEdit class="java.lang.Boolean" value="false"/>
+                    </clientProperties>
+                  </component>
+                </children>
+              </scrollpane>
+            </children>
+          </grid>
+          <grid id="68d67" binding="visionInmuebles" layout-manager="BorderLayout" hgap="0" vgap="0">
+            <constraints>
+              <card name="Card2"/>
+            </constraints>
+            <properties>
+              <background color="-855310"/>
+              <foreground color="-986896"/>
+            </properties>
+            <border type="empty">
+              <size top="50" left="50" bottom="50" right="50"/>
+            </border>
+            <children>
+              <scrollpane id="24a98">
+                <constraints border-constraint="Center"/>
+                <properties>
+                  <background color="-855310"/>
+                  <font name="Century Gothic" size="16" style="1"/>
+                  <foreground color="-15790321"/>
+                </properties>
+                <border type="empty">
+                  <size top="10" left="10" bottom="10" right="10"/>
+                </border>
+                <children>
+                  <component id="8e074" class="javax.swing.JTable" binding="tablaInmuebles">
+                    <constraints/>
+                    <properties>
+                      <background color="-855310"/>
+                      <focusable value="false"/>
+                      <font name="Century Gothic" size="12" style="1"/>
+                      <foreground color="-15790321"/>
+                      <gridColor color="-2630951"/>
+                      <inheritsPopupMenu value="false"/>
+                      <rowHeight value="25"/>
+                      <selectionBackground color="-11089728"/>
+                      <selectionForeground color="-14211289"/>
+                      <showVerticalLines value="false"/>
+                    </properties>
+                  </component>
+                </children>
+              </scrollpane>
+            </children>
+          </grid>
+        </children>
+      </grid>
+      <grid id="e5434" layout-manager="BorderLayout" hgap="0" vgap="0">
+        <constraints border-constraint="South"/>
+        <properties>
+          <preferredSize width="376" height="45"/>
+        </properties>
+        <border type="empty"/>
+        <children>
+          <component id="24ade" class="javax.swing.JButton" binding="buttonAtras">
+            <constraints border-constraint="West"/>
+            <properties>
+              <borderPainted value="false"/>
+              <contentAreaFilled value="true"/>
+              <defaultCapable value="true"/>
+              <focusCycleRoot value="false"/>
+              <font/>
+              <foreground color="-13947600"/>
+              <hideActionText value="true"/>
+              <horizontalAlignment value="0"/>
+              <horizontalTextPosition value="0"/>
+              <margin top="10" left="0" bottom="0" right="0"/>
+              <maximumSize width="0" height="0"/>
+              <minimumSize width="0" height="0"/>
+              <opaque value="true"/>
+              <preferredSize width="188" height="34"/>
+              <requestFocusEnabled value="true"/>
+              <text value="⭠ Nueva consulta"/>
+              <verifyInputWhenFocusTarget value="true"/>
+              <visible value="true"/>
+            </properties>
+          </component>
+          <component id="a5dab" class="javax.swing.JButton" binding="buttonInforme">
+            <constraints border-constraint="East"/>
+            <properties>
+              <borderPainted value="false"/>
+              <margin top="10" left="0" bottom="0" right="0"/>
+              <preferredSize width="188" height="34"/>
+              <text value="Crear Informe"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
